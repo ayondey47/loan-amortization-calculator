@@ -1,5 +1,7 @@
 # Loan Amortization Calculator
 
+[![tests](https://github.com/ayondey47/loan-amortization-calculator/actions/workflows/tests.yml/badge.svg)](https://github.com/ayondey47/loan-amortization-calculator/actions/workflows/tests.yml)
+
 A dependency-free calculator that builds a full month-by-month **amortization
 schedule** for any installment loan (mortgage, auto, personal) and models the
 payoff impact of a fixed **extra monthly principal payment** — how many months
